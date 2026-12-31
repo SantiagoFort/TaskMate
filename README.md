@@ -1,32 +1,43 @@
-# Tareas Pendientes ✅
+# TaskMate
 
-Aplicación web desarrollada con **React** que permite gestionar tareas pendientes de forma simple y rápida.  
-No requiere registro y las tareas se guardan localmente en el dispositivo del usuario.
+A lightweight, responsive task management web application built with React. Tasks are saved in the browser, without requiring an account or a backend.
 
-## Funcionalidades
+## Features
 
-- ✅ Agregar tareas pendientes.
-- ✅ Eliminar tareas cuando las completes.
-- ✅ Contador de tareas activas.
-- ✅ Guarda las tareas localmente en cada dispositivo.
+- Add and remove tasks.
+- Display an active task count.
+- Persist tasks locally between browser sessions.
+- Responsive web interface.
 
-## Tecnologías usadas
+## Technology stack
 
-- React
-- JavaScript
-- HTML / CSS
-- Local Storage
-- Vercel (Hosting)
+React · JavaScript · HTML · CSS · Browser Local Storage
+
+## Getting started
+
+Requires Node.js and npm.
+
+```bash
+git clone https://github.com/SantiagoFort/TaskMate.git
+cd TaskMate
+npm ci
+npm start
+```
+
+The development server normally opens at http://localhost:3000.
+
+| Command | Purpose |
+| --- | --- |
+| `npm start` | Start the development server |
+| `npm run build` | Generate a production build |
+| `npm test` | Start the test runner |
 
 ## Demo
 
-🔗 [Probar la aplicación](https://task-mate-theta.vercel.app)
+[Previous Vercel deployment](https://task-mate-theta.vercel.app) — availability may vary.
 
-## Cómo ejecutar el proyecto localmente
+## Project scope
 
-1. Clonar el repositorio
-2. Ejecutar los siguientes comandos:
+A personal frontend project focused on React, browser storage and user interaction. Data is stored on the current device; there is no account system or cross-device synchronization.
 
-```bash
-npm install
-npm start
+**Author:** [Santiago Fort](https://github.com/SantiagoFort)
